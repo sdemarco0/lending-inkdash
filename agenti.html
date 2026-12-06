@@ -8,9 +8,30 @@
 <meta property="og:title" content="Inkdash™ — il preventivo lo consegni prima di uscire dal cliente">
 <meta property="og:description" content="Dal sopralluogo al documento firmato, in dieci minuti. Funziona senza linea. 15 giorni di prova, tutto aperto, senza carta.">
 <meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Manrope e Inter serviti dal sito: nessuna richiesta a Google */
+@font-face{font-family:'Manrope';font-style:normal;font-weight:500;font-display:swap;src:url(font/manrope-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:500;font-display:swap;src:url(font/manrope-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:500;font-display:swap;src:url(font/manrope-cyrillic-500-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:700;font-display:swap;src:url(font/manrope-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:700;font-display:swap;src:url(font/manrope-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:700;font-display:swap;src:url(font/manrope-cyrillic-700-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:800;font-display:swap;src:url(font/manrope-latin-800-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:800;font-display:swap;src:url(font/manrope-latin-ext-800-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:800;font-display:swap;src:url(font/manrope-cyrillic-800-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(font/inter-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(font/inter-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(font/inter-cyrillic-400-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(font/inter-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(font/inter-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(font/inter-cyrillic-500-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(font/inter-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(font/inter-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(font/inter-cyrillic-600-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(font/inter-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(font/inter-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(font/inter-cyrillic-700-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+</style>
 <style>
 :root{
   box-sizing:border-box;
@@ -1917,6 +1938,7 @@ table.conf tr.prezzo td.noi{background:rgba(243,111,36,.14);color:var(--arancio)
         <p style="margin:0 0 4px"><a href="#mandanti">Più aziende</a></p>
         <p style="margin:0 0 4px"><a href="#confronto">Confronto</a></p>
         <p style="margin:0 0 4px"><a href="video.html">I sette filmati</a></p>
+        <p style="margin:0 0 4px"><a href="affiliati.html">Programma affiliati</a></p>
         <p style="margin:0"><a href="index.html">Per chi fa preventivi</a></p>
       </div>
       <div>
@@ -2170,7 +2192,7 @@ table.conf tr.prezzo td.noi{background:rgba(243,111,36,.14);color:var(--arancio)
 <hr>
 <h2>In breve</h2>
 <p class="intestazione"><strong>Inkdash non utilizza cookie.</strong> Non ci sono cookie di profilazione, non c’è pubblicità, non ci sono strumenti di analisi o di tracciamento, non ci sono componenti di social network.</p>
-<p>Per questo motivo <strong>non compare nessun banner per il consenso</strong>: non c’è niente da autorizzare.</p>
+<p>Per questo motivo <strong>non compare nessun banner per il consenso</strong>: non c’è niente da autorizzare. L’unica eccezione riguarda chi arriva attraverso il link personale di un affiliato: in quel caso, e soltanto in quel caso, viene chiesta una singola autorizzazione, spiegata più sotto.</p>
 <p>L’applicazione conserva alcune informazioni nella memoria del dispositivo — non sotto forma di cookie — perché senza di esse non potrebbe funzionare. Sono elencate qui sotto.</p>
 <hr>
 <h2>Che cosa viene conservato sul dispositivo</h2>
@@ -2178,6 +2200,13 @@ table.conf tr.prezzo td.noi{background:rgba(243,111,36,.14);color:var(--arancio)
 <div class="tab-avvolgi"><table><thead><tr><th>Che cosa</th><th>A cosa serve</th></tr></thead><tbody><tr><td><code>inkdash_config_v1</code></td><td>I dati della tua azienda, o delle aziende che gestisci: intestazione, numerazione, condizioni</td></tr><tr><td><code>inkdash_catalogo_v1</code></td><td>Il listino prodotti</td></tr><tr><td><code>inkdash_clienti_v1</code></td><td>L’archivio clienti e i documenti emessi</td></tr><tr><td><code>inkdash_sessione</code></td><td>L’accesso al tuo account, per non doverti ricollegare a ogni apertura</td></tr><tr><td><code>inkdash_nuvola_meta_v1</code></td><td>Quando ciascun dato è cambiato, per allineare i dispositivi</td></tr><tr><td><code>inkdash_nuvola_coda_v1</code></td><td>I dati ancora da sincronizzare quando manca la linea</td></tr><tr><td><code>inkdash_coda_invio_v1</code></td><td>I documenti preparati senza linea, in attesa di essere inviati</td></tr><tr><td><code>inkdash_licenza_v1</code></td><td>Quante aziende comprende il tuo abbonamento</td></tr><tr><td><code>inkdash_sezioni_v1</code></td><td>Quali schermate preferisci tenere aperte o chiuse</td></tr><tr><td><code>inkdash_ocr_key</code></td><td>La chiave per la lettura automatica, se ne hai inserita una tua</td></tr></tbody></table></div>
 <p>Nessuna di queste voci contiene informazioni sulla tua navigazione, né viene usata per fini pubblicitari o statistici.</p>
 <p class="intestazione"><strong>La chiave per la lettura automatica resta esclusivamente sul tuo dispositivo</strong> e non viene mai inviata ai nostri sistemi.</p>
+<hr>
+<h2>Il codice dell’affiliato</h2>
+<p>Inkdash ha un programma di affiliazione: chi lo consiglia riceve una provvigione sugli abbonamenti che porta. Per riconoscerla serve sapere da quale link sei arrivato.</p>
+<p>Questa voce <strong>non è necessaria al funzionamento</strong> del servizio, quindi non viene scritta da sola. Viene conservata <strong>soltanto se la autorizzi</strong>, e la richiesta ti compare <strong>solo se arrivi al sito attraverso il link personale di un affiliato</strong>. Chi arriva in qualunque altro modo non vede nessuna richiesta e non ha nessuna voce in più sul dispositivo.</p>
+<div class="tab-avvolgi"><table><thead><tr><th>Che cosa</th><th>A cosa serve</th><th>Quanto dura</th></tr></thead><tbody><tr><td><code>inkdash_aff_v1</code></td><td>Il codice di chi ti ha fatto conoscere Inkdash, per attribuirgli l’abbonamento se decidi di attivarlo</td><td>60 giorni</td></tr></tbody></table></div>
+<p>Contiene un codice, non dati tuoi: nessun nome, nessun indirizzo, nessuna informazione sulla tua navigazione. Non viene usato per pubblicità, non viene comunicato ad altri siti e l’affiliato non riceve mai i tuoi dati.</p>
+<p>Se non autorizzi, non viene conservato nulla: la provvigione viene riconosciuta solo se attivi l’abbonamento durante la stessa visita. Puoi cancellare questa voce in qualsiasi momento svuotando i dati del sito dal tuo browser.</p>
 <hr>
 <h2>Archiviazione per il funzionamento senza linea</h2>
 <p>Inkdash funziona anche senza connessione. Per riuscirci conserva nel browser una copia dei propri file — pagine, immagini, caratteri — in modo da poter partire quando la rete non c’è.</p>
