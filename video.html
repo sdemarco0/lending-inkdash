@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inkdash™ — i sette filmati, funzione per funzione</title>
+<meta name="description" content="Sette filmati dimostrativi di Inkdash™: panoramica, più aziende, preventivo, catalogo, importazione del listino, archivio clienti e configurazione. Si guardano anche senza audio.">
+<meta property="og:title" content="Inkdash™ — i sette filmati">
+<meta property="og:description" content="Il prodotto che funziona, passaggio per passaggio. Si guardano anche senza audio.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  --arancio:#F36F24;
+  --arancio-scuro:#D85F18;
+  --blu:#092A53;
+  --carta:#FBF8F4;
+  --bianco:#FFFFFF;
+  --testo:#13223A;
+  --testo-soffice:#5A6B85;
+  --bordo:#E4DED4;
+  --display:'Manrope',system-ui,sans-serif;
+  --corpo:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--carta);color:var(--testo);
+  font-family:var(--corpo);font-size:17px;line-height:1.6;
+  -webkit-font-smoothing:antialiased}
+.in{max-width:1020px;margin:0 auto;padding:0 22px}
+a{color:var(--arancio-scuro)}
+
+header{background:var(--blu);color:#fff;padding:14px 0}
+header .barra{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header b{font-family:var(--display);font-size:19px;letter-spacing:-.2px}
+header b sup{font-size:10px;font-weight:600;vertical-align:super}
+.btn{display:inline-block;background:var(--arancio);color:#fff;text-decoration:none;
+  font-family:var(--display);font-weight:800;font-size:15.5px;
+  padding:12px 20px;border-radius:999px;border:0;cursor:pointer;
+  box-shadow:0 8px 20px rgba(243,111,36,.28)}
+.btn:hover{background:var(--arancio-scuro)}
+.btn.piccolo{font-size:14px;padding:10px 16px}
+
+.testa{padding:52px 0 10px;max-width:760px}
+.occhiello{display:inline-block;font-family:var(--display);font-weight:800;
+  font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--arancio-scuro);margin-bottom:12px}
+h1{font-family:var(--display);font-size:clamp(30px,5.2vw,46px);line-height:1.1;
+  letter-spacing:-.8px;margin:0 0 16px}
+.guida{font-size:18.5px;color:var(--testo-soffice);margin:0 0 10px}
+
+.avviso{display:flex;gap:12px;align-items:flex-start;
+  background:#fff;border:1px solid var(--bordo);border-radius:16px;
+  padding:16px 18px;margin:26px 0 8px;font-size:15.5px;color:var(--testo-soffice)}
+.avviso i{font-style:normal;font-size:19px;line-height:1}
+
+.elenco{display:grid;gap:30px;padding:30px 0 10px}
+.film{background:#fff;border:1px solid var(--bordo);border-radius:18px;
+  padding:18px 18px 20px;transition:border-color .15s}
+.film:hover{border-color:var(--arancio)}
+
+.telaio{position:relative;width:100%;aspect-ratio:16/9;
+  border-radius:12px;overflow:hidden;background:#0C2F58;
+  border:0;padding:0;margin:0;display:block;cursor:pointer}
+.telaio img{width:100%;height:100%;object-fit:cover;display:block}
+.telaio iframe{width:100%;height:100%;border:0;display:block}
+.telaio .via{position:absolute;inset:0;display:grid;place-items:end end;
+  padding:4.5%;background:rgba(9,42,83,.10);transition:background .15s}
+.telaio:hover .via{background:rgba(9,42,83,.24)}
+.telaio .bollo{width:78px;height:78px;border-radius:50%;
+  background:var(--arancio);display:grid;place-items:center;
+  box-shadow:0 10px 30px rgba(9,42,83,.35)}
+.telaio .bollo::after{content:"";width:0;height:0;margin-left:6px;
+  border-left:24px solid #fff;border-top:15px solid transparent;border-bottom:15px solid transparent}
+
+.testo-film{display:grid;grid-template-columns:48px 1fr auto;gap:16px;
+  align-items:center;padding:16px 4px 0}
+.testo-film .n{font-family:var(--display);font-weight:800;font-size:26px;
+  color:var(--arancio);text-align:center;line-height:1}
+.testo-film h2{font-family:var(--display);font-size:20.5px;margin:0 0 5px;letter-spacing:-.3px}
+.testo-film p{margin:0;font-size:15.5px;color:var(--testo-soffice);line-height:1.5}
+.testo-film .tempo{font-family:var(--display);font-weight:700;font-size:15px;
+  color:var(--testo-soffice);white-space:nowrap;
+  background:var(--carta);border-radius:999px;padding:7px 13px}
+@media(max-width:700px){
+  .testo-film{grid-template-columns:36px 1fr;gap:12px}
+  .testo-film .tempo{grid-column:2;justify-self:start;margin-top:8px}
+  .testo-film h2{font-size:18.5px}
+  .telaio .bollo{width:62px;height:62px}
+  .telaio .bollo::after{border-left-width:19px;border-top-width:12px;border-bottom-width:12px}
+}
+
+.chiusura{background:var(--blu);color:#fff;margin-top:46px;padding:52px 0}
+.chiusura h2{font-family:var(--display);font-size:clamp(24px,4vw,34px);
+  line-height:1.15;margin:0 0 12px;letter-spacing:-.5px}
+.chiusura p{color:#C6D5E8;margin:0 0 22px;font-size:17px}
+
+footer{padding:28px 0 46px;font-size:14px;color:var(--testo-soffice)}
+footer a{color:var(--testo-soffice)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="in barra">
+    <b>Inkdash<sup>™</sup></b>
+    <a class="btn piccolo" href="https://inkdashpro.netlify.app" rel="noopener">Prova 15 giorni</a>
+  </div>
+</header>
+
+<div class="in">
+  <div class="testa">
+    <span class="occhiello">I filmati</span>
+    <h1>Il prodotto che funziona, passaggio per passaggio.</h1>
+    <p class="guida">Non sono animazioni di marketing: è l&rsquo;app vera che si muove, alla velocità con cui la si usa davanti a un cliente. Ogni scena resta a schermo il tempo che serve a leggerla.</p>
+  </div>
+
+  <div class="avviso">
+    <i>&#128172;</i>
+    <div>Una voce racconta che cosa succede, e <b>ogni frase è anche scritta</b> in fondo allo schermo: si guardano anche senza audio. Nella descrizione di ogni filmato, su YouTube, ci sono i capitoli per saltare al punto che interessa. <b>Il video parte solo quando lo avvii tu</b>: finché non clicchi, questa pagina non contatta YouTube.</div>
+  </div>
+
+  <div class="elenco">
+
+    <div class="film">
+      <button class="telaio" data-video="LO28ECDR4xI" aria-label="Avvia il filmato: tutto quello che fa">
+        <img src="copertina-panoramica.jpg" alt="" width="1280" height="720" loading="lazy">
+        <span class="via"><span class="bollo"></span></span>
+      </button>
+      <div class="testo-film">
+        <div class="n">1</div>
+        <div>
+          <h2>Tutto quello che fa</h2>
+          <p>La panoramica completa, funzione per funzione: se devi guardarne uno solo, guarda questo.</p>
+        </div>
+        <div class="tempo">3:41</div>
+      </div>
+    </div>
+
+    <div class="film">
+      <button class="telaio" data-video="ZWxPLn7vi4k" aria-label="Avvia il filmato: più aziende, un archivio solo">
+        <img src="copertina-mandanti.jpg" alt="" width="1280" height="720" loading="lazy">
+        <span class="via"><span class="bollo"></span></span>
+      </button>
+      <div class="testo-film">
+        <div class="n">2</div>
+        <div>
+          <h2>Più aziende, un archivio solo</h2>
+          <p>Due ditte, un&rsquo;officina e un negozio, o più marchi rappresentati: ognuna con la sua intestazione, il suo listino e la sua numerazione. I clienti restano gli stessi.</p>
+        </div>
+        <div class="tempo">3:20</div>
+      </div>
+    </div>
+
+    <div class="film">
+      <button class="telaio" data-video="qvyfGdih248" aria-label="Avvia il filmato: il preventivo, dal cliente alla firma">
+        <img src="copertina-preventivo.jpg" alt="" width="1280" height="720" loading="lazy">
+        <span class="via"><span class="bollo"></span></span>
+      </button>
+      <div class="testo-film">
+        <div class="n">3</div>
+        <div>
+          <h2>Il preventivo, dal cliente alla firma</h2>
+          <p>Quattro passi: cliente, prodotti, riepilogo, firma. Poi il PDF che parte su WhatsApp.</p>
+        </div>
+        <div class="tempo">4:31</div>
+      </div>
+    </div>
+
+    <div class="film">
+      <button class="telaio" data-video="m3GXC2BlUpc" aria-label="Avvia il filmato: il catalogo">
+        <img src="copertina-catalogo.jpg" alt="" width="1280" height="720" loading="lazy">
+        <span class="via"><span class="bollo"></span></span>
+      </button>
+      <div class="testo-film">
+        <div class="n">4</div>
+        <div>
+          <h2>Il catalogo</h2>
+          <p>Un prodotto scritto a mano, le varianti, e la tendina che compila le righe del documento al posto tuo.</p>
+        </div>
+        <div class="tempo">4:00</div>
+      </div>
+    </div>
+
+    <div class="film">
+      <button class="telaio" data-video="nTC0BnrXD7k" aria-label="Avvia il filmato: il listino importato dal file">
+        <img src="copertina-importazione.jpg" alt="" width="1280" height="720" loading="lazy">
+        <span class="via"><span class="bollo"></span></span>
+      </button>
+      <div class="testo-film">
+        <div class="n">5</div>
+        <div>
+          <h2>Il listino importato dal file</h2>
+          <p>Excel, CSV, Word, PDF o la fotografia di un listino di carta. Vedi la proposta riga per riga prima di confermare.</p>
+        </div>
+        <div class="tempo">4:23</div>
+      </div>
+    </div>
+
+    <div class="film">
+      <button class="telaio" data-video="3XtyBPmmPuw" aria-label="Avvia il filmato: l'archivio clienti">
+        <img src="copertina-archivio.jpg" alt="" width="1280" height="720" loading="lazy">
+        <span class="via"><span class="bollo"></span></span>
+      </button>
+      <div class="testo-film">
+        <div class="n">6</div>
+        <div>
+          <h2>L&rsquo;archivio clienti</h2>
+          <p>Si riempie da solo a ogni documento. Ripeti ordine, riapri un documento passato, esporta tutto.</p>
+        </div>
+        <div class="tempo">3:28</div>
+      </div>
+    </div>
+
+    <div class="film">
+      <button class="telaio" data-video="3dA6u9Qw9xk" aria-label="Avvia il filmato: la configurazione">
+        <img src="copertina-configurazione.jpg" alt="" width="1280" height="720" loading="lazy">
+        <span class="via"><span class="bollo"></span></span>
+      </button>
+      <div class="testo-film">
+        <div class="n">7</div>
+        <div>
+          <h2>La configurazione</h2>
+          <p>Si fa una volta sola: dati dell&rsquo;azienda, logo, paese, imposta e numerazione. Poi non ci pensi più.</p>
+        </div>
+        <div class="tempo">3:53</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="chiusura">
+  <div class="in">
+    <h2>Visto come funziona? Provalo sui tuoi file.</h2>
+    <p>Quindici giorni con tutte le funzioni, senza carta di credito. Il listino che hai già lo importi il primo giorno.</p>
+    <a class="btn" href="https://inkdashpro.netlify.app" rel="noopener">Registrati per la prova di 15 giorni</a>
+  </div>
+</div>
+
+<footer>
+  <div class="in">
+    <a href="agenti.html">Per agenti plurimandatari</a> &middot;
+    <a href="index.html">Per chi fa preventivi</a> &middot;
+    <a href="https://www.youtube.com/@inkdashpro" rel="noopener">Il canale YouTube</a> &middot;
+    <a href="https://inkdashpro.netlify.app" rel="noopener">Accedi</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  document.querySelectorAll('.telaio').forEach(function(telaio){
+    telaio.addEventListener('click', function(){
+      var id = telaio.getAttribute('data-video');
+      if(!id) return;
+      var quadro = document.createElement('iframe');
+      quadro.src = 'https://www.youtube-nocookie.com/embed/' + id +
+                   '?autoplay=1&rel=0&modestbranding=1&hl=it';
+      quadro.title = telaio.getAttribute('aria-label') || 'Filmato Inkdash';
+      quadro.allow = 'accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen';
+      quadro.setAttribute('allowfullscreen','');
+      quadro.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
+      var casa = document.createElement('div');
+      casa.className = 'telaio';
+      casa.style.cursor = 'default';
+      casa.appendChild(quadro);
+      telaio.replaceWith(casa);
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
