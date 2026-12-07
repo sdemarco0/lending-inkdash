@@ -108,7 +108,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .occhiello{display:inline-flex;align-items:center;gap:8px;background:var(--bianco);
   border:1px solid var(--bordo);border-radius:999px;padding:7px 15px;font-size:13.5px;
   font-weight:600;color:var(--blu);margin-bottom:22px}
-.occhiello b{color:var(--arancio)}
+.occhiello b{color:var(--arancio);white-space:nowrap}
+@media (max-width:560px){.occhiello{display:inline-block;text-align:center;line-height:1.55;font-size:12.5px;padding:7px 13px}}
 h1 em{font-style:normal;color:var(--arancio)}
 .eroe p.guida{margin-top:20px;max-width:30ch}
 .eroe-azioni{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
@@ -899,7 +900,7 @@ table.conf tr.prezzo td.noi{background:rgba(243,111,36,.14);color:var(--arancio)
 <section class="eroe">
   <div class="in eroe-griglia">
     <div>
-      <span class="occhiello">Preventivi e conferme d’ordine · <b>senza linea</b> · <b>sei lingue</b></span>
+      <span class="occhiello">Preventivi e conferme d’ordine&nbsp;· <b>senza linea</b>&nbsp;· <b>sei lingue</b></span>
       <h1>Il preventivo lo consegni <em>prima di uscire</em> dal cliente.</h1>
       <p class="guida">Non la sera. Non domani. Non «appena rientro in ufficio». Lo scrivi davanti a lui, glielo fai firmare sullo schermo e glielo mandi su WhatsApp mentre siete ancora seduti.</p>
       <div class="eroe-azioni">
