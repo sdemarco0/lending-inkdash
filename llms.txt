@@ -1,0 +1,22 @@
+# Inkdash™
+
+> App per fare preventivi e conferme d'ordine dal telefono. Il cliente firma sullo schermo, il PDF parte su WhatsApp o per email, e funziona anche senza connessione. Per chiunque debba dare un prezzo a un cliente: artigiani, impiantisti, agenti di commercio, negozi, studi tecnici. In italiano, con documenti in sei lingue.
+
+- Prezzo: 21,70 € al mese o 217 € all'anno, IVA esclusa; +7,70 € al mese o +77 € all'anno per ogni azienda o mandante in più.
+- Prova: 15 giorni con tutte le funzioni, senza carta di credito.
+- Firma: firma elettronica semplice per accettazione, non firma digitale qualificata.
+- Non fa fatture elettroniche.
+- Contatti: info@inkdashpro.com
+
+## Pagine
+
+- [Home: funzioni, confronto, domande frequenti](https://www.inkdashpro.com/)
+- [Prezzi in formato testo](https://www.inkdashpro.com/pricing.md)
+- [I sette filmati dimostrativi](https://www.inkdashpro.com/video)
+- [Per agenti plurimandatari](https://www.inkdashpro.com/agenti)
+- [Programma affiliati](https://www.inkdashpro.com/affiliati)
+- [Termini, privacy e cookie](https://www.inkdashpro.com/legale)
+
+## App
+
+- [Accesso e prova gratuita](https://app.inkdashpro.com)
